@@ -19,21 +19,9 @@ unga. Vad väntar du på, kom med!"
         <h2 id="alder">7-9-åringar</h2>
     </div>
 </div>
-<div class="blue-bg">
-    <blockquote cite="https://partio-ohjelma.fi/sv">
-        Vargungarna är 7-9 år gamla scouter och de är indelade i grupper som kallas flockar.
-        I vargungeverksamheten gnisslar man inte tänder eller finslipar tävlingsutrustningen, utan njuter av
-        det
-        stundande äventyret. Lekar och berättelser spelar en viktig roll i vargungarnas värld. Vargungarna
-        lär
-        sig
-        nya färdigheter och lär sig att fungera tillsammans på ett lekfullt sätt.
-        Utöver mötena varje vecka träffas vargungarna på utfärder och andra scoutevenemang så som scoutläger
-        och
-        vargungetävlingar. I vargungeprogrammet följer man spår: vargungarna gör mångsidiga aktiviteter inne
-        och
-        ute, i kårlokalen och på utfärderna.
-        Det viktiga är att vargungarna själv får göra sådant som är konkret.
-    </blockquote>
-    <p>- <a href="https://partio-ohjelma.fi/sv">Finlands Scouter</a></p>
+
+<div class="blue-bg" markdown="1">
+> Vargungarna är 7-9 år gamla scouter och de är indelade i grupper som kallas flockar. I vargungeverksamheten gnisslar man inte tänder eller finslipar tävlingsutrustningen, utan njuter av det stundande äventyret. Lekar och berättelser spelar en viktig roll i vargungarnas värld. Vargungarna lär sig nya färdigheter och lär sig att fungera tillsammans på ett lekfullt sätt. Utöver mötena varje vecka träffas vargungarna på utfärder och andra scoutevenemang så som scoutläger och vargungetävlingar. I vargungeprogrammet följer man spår: vargungarna gör mångsidiga aktiviteter inne och ute, i kårlokalen och på utfärderna. Det viktiga är att vargungarna själv får göra sådant som är konkret.
+
+\- <cite>[Finlands Scouter](https://partio-ohjelma.fi/sv)</cite>
 </div>

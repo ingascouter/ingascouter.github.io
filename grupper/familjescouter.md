@@ -18,17 +18,9 @@ unga. Vad väntar du på, kom med!"
         <h2 id="alder">3-6-åringar</h2>
     </div>
 </div>
-<div class="blue-bg">
-    <blockquote cite="https://partio-ohjelma.fi/sv">
-        Familjescouting är en ny verksamhetsform med målet att erbjuda en gemensam
-        fritidsverksamhet för hela familjen, i
-        enlighet med scoutingens värderingar. Familjescoutprogrammet består av sex stycken
-        aktivitetsetapper;
-        vardagsliv,
-        utfärd, hantverk, uteliv och natur samt deltagande i kårens verksamhet. Varje aktivitet får gärna
-        utföras
-        flera gånger
-        under scoutåret.
-    </blockquote>
-    <p>- <a href="https://partio-ohjelma.fi/sv">Finlands Scouter</a></p>
+
+<div class="blue-bg" markdown="1">
+> Familjescouting är en ny verksamhetsform med målet att erbjuda en gemensam fritidsverksamhet för hela familjen, i enlighet med scoutingens värderingar. Familjescoutprogrammet består av sex stycken aktivitetsetapper; vardagsliv, utfärd, hantverk, uteliv och natur samt deltagande i kårens verksamhet. Varje aktivitet får gärna utföras flera gånger under scoutåret.
+
+\- <cite>[Finlands Scouter](https://partio-ohjelma.fi/sv)</cite>
 </div>
