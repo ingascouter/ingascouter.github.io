@@ -2,15 +2,7 @@ main {
     min-height: calc(100svh - 55px);
 }
 
-.horizontal-stack {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-content: center;
-    justify-content: center;
-    gap: 1rem;
-}
-
+// Banner picture styling
 .banner {
     width: 100%;
     max-height: 305px;
@@ -18,107 +10,193 @@ main {
     border-radius: 0 0 30px 30px;
 }
 
+// Apply a fade to the banner picture
 .fade {
     mask-image: linear-gradient(rgba(0, 0, 0, 1), rgba(0, 0, 0, 0.5) 70%, rgba(0, 0, 0, 0));
     margin-bottom: -3rem;
 }
 
+// Styles for the article body
 article {
     line-height: 2rem;
     padding: 1rem;
     margin: auto;
     max-width: 900px;
+
+    // Reset all paddings and margins to the browser defaults
+    * {
+        padding: revert;
+        margin: revert;
+    }
+
+    // Link styling
+    a:link {
+        color: var(--button-hover);
+    }
+
+    a:hover {
+        text-decoration: none;
+    }
+
+    // Images
+    img {
+        margin: auto;
+        display: block;
+        max-height: 70vh;
+        border-radius: 20px;
+    }
+
+    // Header styling
+    h1 {
+        font-family: Tondu;
+        margin-bottom: 2rem;
+        letter-spacing: 1px;
+        text-align: center;
+        font-size: 40px;
+        font-weight: normal;
+    }
+
+    // Styling for the description in the start of the page
+    .description {
+        background: var(--body-alt);
+        border: 1px solid #aaaaaa50;
+        padding: 0.7rem 1rem;
+        border-radius: 20px;
+        margin-bottom: 1rem;
+        p {
+            margin: 0;
+        }
+        span {
+            font-weight: bold;
+            font-size: smaller;
+        }
+    }
+
+    // Styling for the header anchors (#id links)
+    .anchor {
+        transition: 0.2s;
+        opacity: 0;
+    }
+
+    .anchor-heading:hover .anchor,
+    .anchor-heading:focus-within .anchor {
+        opacity: 1;
+    }
+
+    // Paragraphs should have some magin between them
+    p {
+        margin-bottom: 1rem;
+    }
+
+    // Button styling
+    .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 1rem 1.5rem;
+        border-radius: 30px;
+        background: var(--button-default);
+        color: white;
+        font-weight: bold;
+        line-height: 1.2;
+        text-decoration: none;
+        transition: background 0.2s ease;
+        margin-top: 1rem;
+        &:hover {
+            background: var(--button-hover);
+            color: white;
+        }
+    }
+
+    // Blockquote styling
+    blockquote {
+        p {
+            display: inline;
+        }
+        ::before {
+            content: open-quote;
+        }
+
+        ::after {
+            content: close-quote;
+        }
+
+        ::before,
+        ::after {
+            display: inline-block;
+            vertical-align: bottom;
+            font-size: 4em;
+            top: 0.2em;
+            position: relative;
+        }
+    }
+
+    // Horizontal stack for when you want e.g. buttons next to each other by default
+    .horizontal-stack {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-content: center;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    // Make container take up one viewport
+    .fullpage {
+        min-height: 100vh;
+        align-content: center;
+    }
+
+    // Details element styling; used for Q&A and TOC
+    details {
+        border: 1px solid #aaaaaa50;
+        background: var(--body-alt);
+        border-radius: 18px;
+        padding: 0.5rem;
+        padding-bottom: 0;
+        margin-bottom: 1rem;
+        summary {
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin: -0.5rem -0.5rem 0;
+            padding: 0.5rem 1rem;
+            -webkit-user-select: none;
+            user-select: none;
+        }
+        &[open] {
+            padding-bottom: 0.5rem;
+        }
+
+        &[open] summary {
+            border-bottom: 1px solid #aaa;
+            margin-bottom: 0.5rem;
+        }
+        @media (hover: hover) {
+            &:hover {
+                box-shadow: 0 0 5px 5px var(--body-alt);
+                cursor: pointer;
+            }
+        }
+    }
+
+    // Spoiler texts for those super secret messages
+    .spoiler,
+    .spoiler::selection {
+        background: var(--body-txt);
+        color: transparent;
+        border-radius: 0.2rem;
+        padding: 2px;
+        cursor: pointer;
+    }
+
+    .spoiler:hover {
+        background: var(--body-alt);
+        color: unset;
+    }
 }
 
-article * {
-    padding: revert;
-    margin: revert;
-}
-
-article a:link {
-    color: var(--button-hover);
-}
-
-article a:hover {
-    text-decoration: none;
-}
-
-article img {
-    margin: auto;
-    display: block;
-    max-height: 70vh;
-    border-radius: 20px;
-}
-
-article h1 {
-    font-family: Tondu;
-    margin-bottom: 2rem;
-    letter-spacing: 1px;
-    text-align: center;
-    font-size: 40px;
-    font-weight: normal;
-}
-
-article .description {
-    background: var(--body-alt);
-    border: 1px solid #aaaaaa50;
-    padding: 0.7rem 1rem;
-    border-radius: 20px;
-    margin-bottom: 1rem;
-}
-
-article .description p {
-    margin: 0;
-}
-
-article .description span {
-    font-weight: bold;
-    font-size: smaller;
-}
-
-.anchor {
-    transition: 0.2s;
-    opacity: 0;
-}
-
-.anchor-heading:hover .anchor,
-.anchor-heading:focus-within .anchor {
-    opacity: 1;
-}
-
-article p {
-    margin-bottom: 1rem;
-}
-
-article a.button {
-    background: var(--button-hover);
-    padding: 0.5rem 1rem;
-    color: white;
-    border-radius: 10px;
-    display: inline-block;
-    font-weight: bold;
-    text-decoration: none;
-    margin-top: 1rem;
-}
-
-.button:hover {
-    background: var(--button-default);
-}
-
-.spoiler,
-.spoiler::selection {
-    background: var(--body-txt);
-    color: transparent;
-    border-radius: 0.2rem;
-    padding: 2px;
-    cursor: pointer;
-}
-
-.spoiler:hover {
-    background: var(--body-alt);
-    color: unset;
-}
-
+// Badge at the bottom of the page to show when it was last updated
 .updated {
     background: var(--body-alt);
     padding: 0 8px;

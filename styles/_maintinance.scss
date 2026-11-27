@@ -12,3 +12,7 @@
     display: block;
     justify-content: center;
 }
+
+.nav-links {
+    --mobile-menu-top: calc(-30px + 80px);
+}

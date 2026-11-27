@@ -49,7 +49,7 @@ h6 {
 
 /* Improve line wrapping */
 p {
-    text-wrap: pretty;
+    text-wrap: balance;
 }
 
 h1,
@@ -64,9 +64,9 @@ h6 {
 /* Remove borders and add hover effect*/
 button {
     border: none;
-}
-button:hover {
-    cursor: pointer;
+    &:hover {
+        cursor: pointer;
+    }
 }
 
 /* Import fonts */

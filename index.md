@@ -10,11 +10,10 @@ date: 2025-01-23
 
 <section class="fullpage">
     <h1>Välkommen till Ingå Scouter!</h1>
-
-    <div class="cta-btns">
-        <a href="/bli/vad">Vad är scouting?</a>
-        <a href="#join">Kom med i scouterna!</a>
-        <a href="#faq">Svar på vanliga frågor</a>
+    <div class="horizontal-stack">
+        <a class="button" href="/bli/vad">Vad är scouting?</a>
+        <a class="button" href="#join">Kom med i scouterna!</a>
+        <a class="button" href="#faq">Svar på vanliga frågor</a>
     </div>
 </section>
 
@@ -32,9 +31,9 @@ date: 2025-01-23
     <h2>Kom med i Ingå Scouter!</h2>
     <p>Nya hurtiga scouter är alltid välkomna med i vårt glada gäng. Vi har verksamhet för alla åldrar.
         Vi välkomnar varmt föräldrar och gamla scouter med i verksamheten.</p>
-    <div class="cta-btns">
-        <a href="/bli/barn">Kom med som barn</a>
-        <a href="/bli/vuxen">Kom med som vuxen</a>
+    <div class="horizontal-stack">
+        <a class="button" href="/bli/barn">Kom med som barn</a>
+        <a class="button" href="/bli/vuxen">Kom med som vuxen</a>
     </div>
 </section>
 

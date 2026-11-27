@@ -3,51 +3,29 @@
     place-items: center;
     padding: 4rem 1rem;
     text-align: center;
-}
 
-.not-found-card {
-    max-width: 620px;
-    width: 100%;
-    padding: 3.5rem 2rem;
-    border: 1px solid #aaaaaa50;
-    border-radius: 30px;
-    background: var(--body-alt);
-}
+    .not-found-card {
+        max-width: 620px;
+        width: 100%;
+        padding: 3.5rem 2rem;
+        border: 1px solid #aaaaaa50;
+        border-radius: 30px;
+        background: var(--body-alt);
+    }
 
-.not-found-code {
-    color: var(--button-hover);
-    font-family: Tondu;
-    font-size: clamp(5rem, 18vw, 9rem);
-    line-height: 0.9;
-    margin-bottom: 1.5rem;
-}
+    span {
+        color: var(--button-hover);
+        font-family: Tondu;
+        font-size: clamp(5rem, 18vw, 9rem);
+        line-height: 0.9;
+        margin-bottom: 1.5rem;
+        margin-top: 0;
+    }
 
-.not-found-card h1 {
-    font-family: Tondu;
-    font-size: clamp(2rem, 7vw, 3rem);
-    font-weight: normal;
-    margin-bottom: 1rem;
-}
-
-.not-found-card p:not(.not-found-code) {
-    max-width: 48ch;
-    margin: 0 auto 2rem;
-}
-
-.not-found-button {
-    display: inline-block;
-    padding: 0.75rem 1.25rem;
-    border-radius: 30px;
-    background: var(--button-hover);
-    color: white;
-    font-weight: bold;
-    text-decoration: none;
-    transition: background 0.2s ease;
-}
-.not-found-button:hover {
-    background: var(--button-default);
-}
-
-.not-found-button i {
-    padding-left: 0.5rem;
+    h1 {
+        font-family: var();
+        font-size: clamp(2rem, 7vw, 3rem);
+        font-weight: normal;
+        margin-bottom: 1rem;
+    }
 }
