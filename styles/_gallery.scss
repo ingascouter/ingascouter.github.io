@@ -32,8 +32,7 @@
     img.square {
         aspect-ratio: 1;
     }
-}
-
-.single-column {
-    grid-template-columns: 1fr;
+    &.single-column {
+        grid-template-columns: 1fr;
+    }
 }
