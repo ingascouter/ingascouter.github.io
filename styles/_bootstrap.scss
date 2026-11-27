@@ -61,6 +61,14 @@ h6 {
     text-wrap: balance;
 }
 
+/* Remove borders and add hover effect*/
+button {
+    border: none;
+}
+button:hover {
+    cursor: pointer;
+}
+
 /* Import fonts */
 @font-face {
     font-family: Bremen;
