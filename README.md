@@ -71,3 +71,6 @@ Håll ändringarna begränsade, bevara befintlig svensk terminologi och ton och 
 This project is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).
 
 Projektet licensieras under GNU General Public License v3.0. Se [LICENSE](LICENSE).
+
+Third-party open-source notices are available on the [license page](https://ingascouter.github.io/licenser/).
+Tredjepartsmeddelanden för öppen källkod finns på [licenssidan](https://ingascouter.github.io/licenser/).
