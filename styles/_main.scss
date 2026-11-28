@@ -1,3 +1,8 @@
+// Hide elements that require JS if JS is not enabled
+html:not(.js-enabled) .js-needed {
+    display: none;
+}
+
 main {
     min-height: calc(100svh - 55px);
 

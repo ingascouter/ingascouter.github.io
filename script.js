@@ -1,4 +1,5 @@
-// Theme toggle functionality
+// Show elements that require JS
+document.documentElement.classList.add("js-enabled");
 
 // Hide navbar on scroll
 var prevScrollPos = window.scrollY;
@@ -29,11 +30,6 @@ window.onscroll = function () {
   } else {
     mybutton.style.display = "none";
   }
-};
-
-// Show element on load
-window.onload = function () {
-  document.getElementById("theme-toggle").style.display = "block";
 };
 
 // When the user clicks on the button, scroll to the top of the document
