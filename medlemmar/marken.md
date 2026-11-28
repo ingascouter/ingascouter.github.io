@@ -35,7 +35,7 @@ Rigg är en term som används för att beskriva **scoutskjortan där alla märke
 
 Nedan kommer information om var märken sys i allmänhet, samt guider för specifika åldersgrupper. Här är en bild du kan ta till hjälp, men **notera att tomtemärken borde placeras under åldersgruppsmärket**.
 
-![Märken på riggen](/assets/pictures/rigg.jpg)
+[![Märken på riggen](/assets/pictures/rigg.jpg)](/assets/pictures/rigg.jpg)
 
 ### Höger ärm
 
@@ -43,7 +43,7 @@ Nedan kommer information om var märken sys i allmänhet, samt guider för speci
 
 ### Vänster ärm
 
-![Bild på vänster ärm på riggen](/assets/pictures/rigg_vanster.jpg)
+[![Bild på vänster ärm på riggen](/assets/pictures/rigg_vanster.jpg)](/assets/pictures/rigg_vanster.jpg)
 
 På vänster arm sys märken i denna ordning, uppifrån och ner. Alla dessa märken får man av kåren.
 
@@ -55,11 +55,13 @@ På vänster arm sys märken i denna ordning, uppifrån och ner. Alla dessa mär
 
 ### Fickorna
 
-![Bild riggens fickor](/assets/pictures/rigg_fickor.jpg)
+[![Bild riggens fickor](/assets/pictures/rigg_fickor.jpg)](/assets/pictures/rigg_fickor.jpg)
 
 I allmänhet finns uppdrags- och kursmärken på höger ficka under landsmärket. **Det senaste evenemangsmärket placeras ovanför landsmärket. Åldersgruppernas sigill fästs på vänster ficka, i åldersgruppsordning från fickans nedre kant uppåt.** Det är alltid rekommenderat att läsa och följa närmare instruktioner på [scout.fi](https://www.scout.fi/for-scouter/anvisningar/kladsel-och-marken/) för att vara säker på korrekt placering av märken.
 
 ### Visselpipor
+
+[![Visselpipan](/assets/pictures/visselpipa.jpg)](/assets/pictures/visselpipa.jpg)
 
 Visselpipan hålls i riggens vänstra ficka när den bärs. Visselpipssnodden är grön för exlorerscouter, brun för roverscouter utan scoutledarfullmakt, blå för äldre ledare utan scoutledarfullmakt och vit för scoutledare med scoutledarfullmakt.
 
