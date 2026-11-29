@@ -25,7 +25,6 @@ defaults:
       toc: true
 
 plugins:
-  # - jekyll-feed
   - jekyll-sitemap
   - jekyll-seo-tag
   - jekyll-toc
