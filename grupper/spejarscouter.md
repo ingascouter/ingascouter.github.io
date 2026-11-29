@@ -15,7 +15,7 @@ unga. Vad väntar du på, kom med!"
     </div>
     <div>
         <h1 id="grupp">Spejar&shy;scouter</h1>
-        <h2 id="alder">12-15-åringar</h2>
+        <h2 id="alder">12-14-åringar (åk 6-8)</h2>
     </div>
 </div>
 

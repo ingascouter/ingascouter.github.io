@@ -15,7 +15,7 @@ unga. Vad väntar du på, kom med!"
     </div>
     <div>
         <h1 id="grupp">Familje&shy;scouter</h1>
-        <h2 id="alder">3-6-åringar</h2>
+        <h2 id="alder">3-6-åringar (dagis-förskola)</h2>
     </div>
 </div>
 

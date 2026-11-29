@@ -15,7 +15,7 @@ unga. Vad väntar du på, kom med!"
     </div>
     <div>
         <h1 id="grupp">Explorer&shy;scouter</h1>
-        <h2 id="alder">15-17-åringar</h2>
+        <h2 id="alder">15-17-åringar (åk 9 till åk 2 i andra stadiet)</h2>
     </div>
 </div>
 
