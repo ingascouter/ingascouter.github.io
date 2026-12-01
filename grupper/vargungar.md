@@ -16,7 +16,7 @@ unga. Vad väntar du på, kom med!"
     </div>
     <div>
         <h1 id="grupp">Varg&shy;ungar</h1>
-        <h2 id="alder">7-9-åringar</h2>
+        <h2 id="alder">7-9-åringar (åk 1-3)</h2>
     </div>
 </div>
 
