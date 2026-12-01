@@ -51,4 +51,25 @@
         color: var(--button-hover);
         margin: 0;
     }
+
+    @media screen and (max-width: 830px) {
+        .group-title {
+            flex-direction: column;
+        }
+
+        #grupp {
+            color: unset;
+        }
+
+        .logo-container {
+            margin: 0;
+            margin-bottom: 2rem;
+        }
+
+        div:has(#grupp) {
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+    }
 }

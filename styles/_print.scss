@@ -1,0 +1,20 @@
+/* ------------ Print Styles ------------ */
+@media print {
+    header,
+    footer,
+    .banner,
+    #scrolltotop {
+        display: none !important;
+    }
+
+    a {
+        color: black !important;
+    }
+
+    a::after {
+        display: inline-block;
+        content: "\00A0[" attr(href) "]";
+        color: gray;
+        font-style: italic;
+    }
+}
