@@ -17,46 +17,46 @@
                 </a>
 
                 <div class="nav-links">
-                    <div class="nav-panel">
-                        <ul class="nav-items">
-                            {% for item in site.data.nav %}
-                            {% if item.dropdown %}
-                            <li class="dropdown">
-                                <input type="checkbox" id="dropdown{{ forloop.index }}" name="dropdown">
-                                <label title="{{ item.title }}" for="dropdown{{ forloop.index }}" class="dd-btn">
-                                    {{ item.title }}
-                                </label>
-                                <ul class="dropdown-content">
-                                    <div>
-                                        {% for link in item.dropdown %}
-                                        <li><a href="{{ link.url }}" title="{{ link.title }}">{{ link.title }}</a></li>
-                                        {% endfor %}
-                                    </div>
-                                </ul>
-                            </li>
-                            {% else %}
-                            <li>
-                                <a href="{{ item.url }}" title="{{ item.title }}">{{ item.title }}</a>
-                            </li>
-                            {% endif %}
-                            {% endfor %}
+                    <ul class="nav-items">
+                        {% for item in site.data.nav %}
+                        {% if item.dropdown %}
+                        <li class="dropdown">
+                            <input type="checkbox" id="dropdown{{ forloop.index }}" name="dropdown">
+                            <label title="{{ item.title }}" for="dropdown{{ forloop.index }}" class="dd-btn">
+                                {{ item.title }}
+                            </label>
+                            <ul class="dropdown-content">
+                                <div>
+                                    {% for link in item.dropdown %}
+                                    <li><a href="{{ link.url }}" title="{{ link.title }}">{{ link.title }}</a></li>
+                                    {% endfor %}
+                                </div>
+                            </ul>
+                        </li>
+                        {% else %}
+                        <li>
+                            <a href="{{ item.url }}" title="{{ item.title }}">{{ item.title }}</a>
+                        </li>
+                        {% endif %}
+                        {% endfor %}
 
-                            <li class="desk-hide">
-                                <a href="https://kuksa.partio.fi" target="_blank" rel="noopener noreferrer"
-                                    title="Kuksa">Kuksa</a>
-                            </li>
+                        <li class="desk-hide">
+                            <a href="https://kuksa.partio.fi" target="_blank" rel="noopener noreferrer"
+                                title="Kuksa">Kuksa</a>
+                        </li>
 
-                            <li class="desk-hide">
-                                <a href="https://www.heydreamshop.com/ingascouter" target="_blank"
-                                    onclick="webshopCode()" rel="noopener noreferrer" title="Webshop">Webshop</a>
-                            </li>
+                        <li class="desk-hide">
+                            <a href="https://www.heydreamshop.com/ingascouter" target="_blank"
+                                onclick="webshopCode()" rel="noopener noreferrer" title="Webshop">Webshop</a>
+                        </li>
 
-                        </ul>
-                        <a href="/" title="Hem" class="mobile-logo desk-hide" aria-label="Home">
-                            <img draggable="false" height="40" width="40"
-                                src="https://ingascouter.github.io/assets/icons/logo.png" alt="Logo">
-                        </a>
-                    </div>
+                        <li class="mobile-logo desk-hide">
+                            <a href="/" title="Hem" aria-label="Home">
+                                <img draggable="false" height="40" width="40"
+                                    src="https://ingascouter.github.io/assets/icons/logo.png" alt="Logo">
+                            </a>
+                        </li>
+                    </ul>
                 </div>
 
             </div>
