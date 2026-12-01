@@ -48,17 +48,17 @@ footer {
         grid-area: logo-right;
         height: 120px;
     }
+}
 
-    @media print, (max-width: 830px) {
-        footer {
-            grid-template-columns: 1fr 1fr;
-            justify-items: center;
-            grid-template-areas:
-                "logo-left logo-right"
-                "footer-text footer-text";
-        }
+@media print, (max-width: 830px) {
+    footer {
+        grid-template-columns: 1fr 1fr;
+        justify-items: center;
+        grid-template-areas:
+            "logo-left logo-right"
+            "footer-text footer-text";
 
-        footer img {
+        img {
             height: 150px;
             width: auto;
         }
