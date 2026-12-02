@@ -1,4 +1,10 @@
 nav {
+    --nav-clr: var(--button-default);
+    --nav-hover: var(--button-hover);
+    --nav-font: var(--body-font);
+    --nav-open-time: 0.5s;
+    --nav-dd-time: 0.3s;
+
     transition: top var(--nav-open-time);
     position: fixed;
     top: 0;

@@ -90,16 +90,12 @@ button {
 :root {
     --body-txt: light-dark(black, white);
     --body-bg: light-dark(white, black);
+
     --body-alt: light-dark(hsl(0, 0%, 90%), hsl(0, 0%, 10%));
     --body-font: Arial, Helvetica, sans-serif;
+    
     --button-default: hsl(223, 46%, 27%);
     --button-hover: hsl(198, 76%, 52%);
-
-    --nav-clr: var(--button-default);
-    --nav-hover: var(--button-hover);
-    --nav-font: var(--body-font);
-    --nav-open-time: 0.5s;
-    --nav-dd-time: 0.3s;
 
     font-family: var(--body-font);
     background: var(--button-default);
