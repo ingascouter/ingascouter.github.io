@@ -1,5 +1,10 @@
 /* Under maintinance banner */
 .maintinance {
+    // Comment out when maintinance is over
+    /* display: none; */
+    
+    display: grid;
+    place-items: center;
     background: darkred;
     color: white;
     text-align: center;
@@ -18,7 +23,5 @@
     .maintinance {
         font-size: clamp(1rem, 3.5vw, 1.5rem);
         height: 80px;
-        display: grid;
-        place-items: center;
     }
 }
