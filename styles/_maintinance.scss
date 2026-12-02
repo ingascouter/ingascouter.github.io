@@ -13,6 +13,15 @@
     justify-content: center;
 }
 
+@media screen and (max-width: 830px) {
+    .maintinance {
+        font-size: clamp(1rem, 3.5vw, 1.5rem);
+        height: 80px;
+        display: grid;
+        place-items: center;
+    }
+}
+
 .nav-links {
     --mobile-menu-top: calc(-30px + 80px) !important;
 }
