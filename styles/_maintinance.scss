@@ -11,6 +11,7 @@
     top: 55px;
     display: block;
     justify-content: center;
+    z-index: -1;
 }
 
 @media screen and (max-width: 830px) {
@@ -20,8 +21,4 @@
         display: grid;
         place-items: center;
     }
-}
-
-.nav-links {
-    --mobile-menu-top: calc(-30px + 80px) !important;
 }
