@@ -166,7 +166,7 @@ nav {
             height: 3px;
             background: white;
             margin: 5px 0;
-            transition: var(--nav-open-time);
+            transition: var(--nav-open-time) cubic-bezier(.65,.05,.36,1);
             user-select: none;
             border-radius: 2px;
         }
@@ -192,7 +192,7 @@ nav {
             max-height: calc(100vh - var(--mobile-menu-top));
             max-height: calc(100dvh - var(--mobile-menu-top));
             flex-direction: column;
-            transition: var(--nav-open-time) cubic-bezier(0.68, -0.55, 0.27, 1.55);
+            transition: var(--nav-open-time) cubic-bezier(.65,.05,.36,1);
             align-items: center;
             overflow-y: auto;
             overflow-x: hidden;
