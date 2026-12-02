@@ -188,6 +188,7 @@ nav {
             left: 0;
             right: 0;
             top: -100%;
+            transform: translateY(-100%);
             max-height: calc(100vh - var(--mobile-menu-top));
             max-height: calc(100dvh - var(--mobile-menu-top));
             flex-direction: column;
@@ -223,6 +224,7 @@ nav {
                 width: 0;
                 height: 0;
                 border-top: 50vw solid var(--nav-clr);
+                padding-top: 1px;
                 border-right: 50vw solid transparent;
                 border-left: 50vw solid transparent;
             }
@@ -240,6 +242,7 @@ nav {
         .nav-left:has(#mobile-menu-toggle:checked, .nav-links:focus-within) {
             .nav-links {
                 top: var(--mobile-menu-top);
+                transform: translateY(0);
             }
 
             .hamburger span:nth-child(1) {
