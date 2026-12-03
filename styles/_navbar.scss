@@ -12,8 +12,8 @@ nav {
     z-index: 999;
 
     // Spin logo when navigating to home page
-    .logo:hover img,
-    .mobile-logo:hover img {
+    .logo:hover>img,
+    .mobile-logo>a:hover>img {
         animation: spin 0.5s ease-in-out;
     }
 
@@ -253,6 +253,8 @@ nav {
 
         .nav-links li {
             width: 100%;
+            display: grid;
+            place-items: center;
         }
 
         .dropdown-content {
