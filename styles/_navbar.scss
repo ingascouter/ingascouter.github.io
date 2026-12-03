@@ -12,7 +12,8 @@ nav {
     z-index: 999;
 
     // Spin logo when navigating to home page
-    .logo img:hover, .mobile-logo img:hover {
+    .logo:hover img,
+    .mobile-logo:hover img {
         animation: spin 0.5s ease-in-out;
     }
 
@@ -177,7 +178,7 @@ nav {
             height: 3px;
             background: white;
             margin: 5px 0;
-            transition: var(--nav-open-time) cubic-bezier(.65,.05,.36,1);
+            transition: var(--nav-open-time) cubic-bezier(0.65, 0.05, 0.36, 1);
             user-select: none;
             border-radius: 2px;
         }
@@ -203,7 +204,7 @@ nav {
             max-height: calc(100vh - var(--mobile-menu-top));
             max-height: calc(100dvh - var(--mobile-menu-top));
             flex-direction: column;
-            transition: var(--nav-open-time) cubic-bezier(.65,.05,.36,1);
+            transition: var(--nav-open-time) cubic-bezier(0.65, 0.05, 0.36, 1);
             align-items: center;
             overflow-y: auto;
             overflow-x: hidden;
