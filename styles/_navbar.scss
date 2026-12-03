@@ -72,6 +72,14 @@ nav {
         text-wrap: balance;
     }
 
+    a[aria-current="page"]:not(.logo),
+    .dropdown:has(a[aria-current="page"]) > .dd-btn {
+        background: var(--nav-hover);
+        text-decoration: underline;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 0.35em;
+    }
+
     .dd-btn {
         white-space: nowrap;
         position: relative;
@@ -158,6 +166,7 @@ nav {
 
         .logo:hover,
         .logo:focus,
+        .logo[aria-current="page"],
         .nav-items > li:hover,
         .nav-items > li:focus-within,
         .navbar > * > li:hover,
