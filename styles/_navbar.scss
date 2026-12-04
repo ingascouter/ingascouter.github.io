@@ -308,6 +308,9 @@ nav {
             width: 100%;
             display: grid;
             place-items: center;
+            * {
+                width: 100%;
+            }
         }
 
         .dropdown-content {
@@ -355,6 +358,7 @@ nav {
             > a {
                 display: flex;
                 justify-content: center;
+                width: fit-content;
             }
 
             > a > img {
