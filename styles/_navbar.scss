@@ -265,31 +265,22 @@ nav {
             transform: translateX(-50%);
             pointer-events: none;
 
-            &::before,
-            &::after {
-                content: "";
+            svg {
                 position: absolute;
                 top: var(--scarf-seam-inset);
-                width: var(--scarf-seam-stitch-width);
-                height: 70.71vw;
-                background: repeating-linear-gradient(
-                    to bottom,
-                    var(--scarf-seam-stitch-color) 0 var(--scarf-seam-stitch-length),
-                    transparent var(--scarf-seam-stitch-length)
-                        calc(var(--scarf-seam-stitch-length) + var(--scarf-seam-stitch-gap))
-                );
-            }
-
-            &::before {
                 left: 0;
-                transform: rotate(-45deg);
-                transform-origin: top left;
+                width: 100%;
+                height: 50vw;
+                overflow: visible;
             }
 
-            &::after {
-                right: 0;
-                transform: rotate(45deg);
-                transform-origin: top right;
+            path {
+                fill: none;
+                stroke: var(--scarf-seam-stitch-color);
+                stroke-width: var(--scarf-seam-stitch-width);
+                stroke-dasharray: var(--scarf-seam-stitch-length) var(--scarf-seam-stitch-gap);
+                stroke-linecap: round;
+                vector-effect: non-scaling-stroke;
             }
         }
 
