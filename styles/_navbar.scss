@@ -221,6 +221,8 @@ nav {
         }
 
         .nav-items {
+            --scarf-tip-clearance: 4px;
+
             position: relative;
             width: 100%;
             flex: none;
@@ -244,6 +246,7 @@ nav {
                 flex: none;
                 width: 100vw;
                 height: calc(50vw + 1px);
+                margin-bottom: var(--scarf-tip-clearance);
                 background: var(--nav-clr);
                 clip-path: polygon(0 0, 100% 0, 50% 100%);
             }
@@ -258,7 +261,7 @@ nav {
 
             position: absolute;
             z-index: 0;
-            bottom: 0;
+            bottom: var(--scarf-tip-clearance);
             left: 50%;
             width: 100vw;
             height: calc(50vw + 1px);
@@ -267,20 +270,37 @@ nav {
 
             svg {
                 position: absolute;
-                top: var(--scarf-seam-inset);
                 left: 0;
                 width: 100%;
-                height: 50vw;
                 overflow: visible;
             }
 
-            path {
-                fill: none;
-                stroke: var(--scarf-seam-stitch-color);
-                stroke-width: var(--scarf-seam-stitch-width);
-                stroke-dasharray: var(--scarf-seam-stitch-length) var(--scarf-seam-stitch-gap);
-                stroke-linecap: round;
-                vector-effect: non-scaling-stroke;
+            .scarf-outline {
+                top: 0;
+                height: calc(50vw + 1px);
+
+                path {
+                    fill: none;
+                    stroke: var(--scarf-seam-stitch-color);
+                    stroke-width: 2px;
+                    stroke-linecap: round;
+                    stroke-linejoin: round;
+                    vector-effect: non-scaling-stroke;
+                }
+            }
+
+            .scarf-stitches {
+                top: var(--scarf-seam-inset);
+                height: 50vw;
+
+                path {
+                    fill: none;
+                    stroke: var(--scarf-seam-stitch-color);
+                    stroke-width: var(--scarf-seam-stitch-width);
+                    stroke-dasharray: var(--scarf-seam-stitch-length) var(--scarf-seam-stitch-gap);
+                    stroke-linecap: round;
+                    vector-effect: non-scaling-stroke;
+                }
             }
         }
 
