@@ -242,12 +242,54 @@ nav {
                 position: relative;
                 z-index: -1;
                 flex: none;
-                width: 0;
-                height: 0;
-                border-top: 50vw solid var(--nav-clr);
-                padding-top: 1px;
-                border-right: 50vw solid transparent;
-                border-left: 50vw solid transparent;
+                width: 100vw;
+                height: calc(50vw + 1px);
+                background: var(--nav-clr);
+                clip-path: polygon(0 0, 100% 0, 50% 100%);
+            }
+        }
+
+        .scarf-seams {
+            --scarf-seam-inset: -3vw;
+            --scarf-seam-stitch-length: 12px;
+            --scarf-seam-stitch-gap: 10px;
+            --scarf-seam-stitch-width: 2px;
+            --scarf-seam-stitch-color: #7c86a2;
+
+            position: absolute;
+            z-index: 0;
+            bottom: 0;
+            left: 50%;
+            width: 100vw;
+            height: calc(50vw + 1px);
+            transform: translateX(-50%);
+            pointer-events: none;
+
+            &::before,
+            &::after {
+                content: "";
+                position: absolute;
+                top: var(--scarf-seam-inset);
+                width: var(--scarf-seam-stitch-width);
+                height: 70.71vw;
+                background: repeating-linear-gradient(
+                    to bottom,
+                    var(--scarf-seam-stitch-color) 0 var(--scarf-seam-stitch-length),
+                    transparent var(--scarf-seam-stitch-length)
+                        calc(var(--scarf-seam-stitch-length) + var(--scarf-seam-stitch-gap))
+                );
+            }
+
+            &::before {
+                left: 0;
+                transform: rotate(-45deg);
+                transform-origin: top left;
+            }
+
+            &::after {
+                right: 0;
+                transform: rotate(45deg);
+                transform-origin: top right;
             }
         }
 
