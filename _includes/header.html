@@ -57,7 +57,7 @@
                         </li>
 
                         <li class="mobile-logo desk-hide">
-                            <a href="/" title="Hem" aria-label="Home">
+                            <a href="/" title="Hem" aria-label="Home" tabindex="-1">
                                 <img draggable="false" height="40" width="40"
                                     src="https://ingascouter.github.io/assets/icons/logo.png" alt="Logo">
                             </a>
@@ -96,11 +96,36 @@
                     <div class="settings-panel" id="settings-panel">
                         <div>
                             <div class="settings-content">
-                                <h2>Inställningar</h2>
-                                <div id="theme-toggle" class="js-needed">
-                                    <span>Tema</span>
-                                    <button aria-label="Växla tema" title="Växla tema" onclick="toggleDarkMode()"><i
-                                            class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i></button>
+                                <h2 tabindex="-1">Inställningar</h2>
+                                <div id="theme-selector" class="dropdown">
+                                    <input type="checkbox" id="theme-selector-toggle"
+                                        aria-controls="theme-options">
+                                    <label class="dd-btn" for="theme-selector-toggle">
+                                        <i class="fa-solid fa-palette" aria-hidden="true"></i>
+                                        <span>Tema</span>
+                                    </label>
+                                    <div class="dropdown-content" id="theme-options">
+                                        <div role="group" aria-label="Välj tema">
+                                            <button class="theme-option" type="button" data-theme="auto"
+                                                aria-pressed="true">
+                                                <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
+                                                <span>Auto</span>
+                                                <i class="fa-solid fa-check theme-check" aria-hidden="true"></i>
+                                            </button>
+                                            <button class="theme-option js-theme-option" type="button"
+                                                data-theme="light" aria-pressed="false">
+                                                <i class="fa-solid fa-sun" aria-hidden="true"></i>
+                                                <span>Ljust</span>
+                                                <i class="fa-solid fa-check theme-check" aria-hidden="true"></i>
+                                            </button>
+                                            <button class="theme-option js-theme-option" type="button"
+                                                data-theme="dark" aria-pressed="false">
+                                                <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                                                <span>Mörkt</span>
+                                                <i class="fa-solid fa-check theme-check" aria-hidden="true"></i>
+                                            </button>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
                         </div>

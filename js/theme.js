@@ -1,35 +1,57 @@
-// Check for saved dark mode preference in localStorage
 const savedTheme = localStorage.getItem('theme');
-// If none, check browser theme preference
-const prefersDarkScheme = window.matchMedia("(prefers-color-scheme: dark)").matches;
+const themePreference = window.matchMedia("(prefers-color-scheme: dark)");
+const selectedTheme = ['auto', 'dark', 'light'].includes(savedTheme) ? savedTheme : 'light';
 
-if (savedTheme === 'dark' || (!savedTheme && prefersDarkScheme)) {
-    enableDarkMode();
-} else {
-    disableDarkMode();
+function applyTheme(theme) {
+    document.documentElement.style.colorScheme = theme === 'auto'
+        ? (themePreference.matches ? 'dark' : 'light')
+        : theme;
 }
 
-// Function to enable dark mode
-function enableDarkMode() {
-    // Set body "color scheme" style to "only dark"
-    document.documentElement.style.colorScheme = 'dark';
-    // Set localStorage to dark
-    localStorage.setItem('theme', 'dark');
-}
+applyTheme(selectedTheme);
 
-// Function to disable dark mode
-function disableDarkMode() {
-    // Set body "color scheme" style to "only light"
-    document.documentElement.style.colorScheme = 'light';
-    // Set localStorage to light
-    localStorage.setItem('theme', 'light');
-}
+document.addEventListener('DOMContentLoaded', () => {
+    const themeSelector = document.getElementById('theme-selector');
+    const themeCheckbox = document.getElementById('theme-selector-toggle');
+    const themeOptions = themeSelector.querySelectorAll('[data-theme]');
 
-// Toggle dark mode function, called by button click, default to dark as page is light by default
-function toggleDarkMode() {
-    if (document.documentElement.style.colorScheme === 'dark') {
-        disableDarkMode();
-    } else {
-        enableDarkMode();
-    }
-}
+    themeCheckbox.addEventListener('change', () => {
+        themeSelector.classList.toggle('is-closed', !themeCheckbox.checked);
+    });
+
+    themeSelector.addEventListener('focusin', () => {
+        themeSelector.classList.remove('is-closed');
+    });
+
+    themeSelector.addEventListener('focusout', (event) => {
+        if (!themeSelector.contains(event.relatedTarget) && !themeCheckbox.checked) {
+            themeSelector.classList.add('is-closed');
+        }
+    });
+
+    themeSelector.addEventListener('mouseenter', () => {
+        if (!themeCheckbox.checked) {
+            themeSelector.classList.remove('is-closed');
+        }
+    });
+
+    themeOptions.forEach((option) => {
+        option.setAttribute('aria-pressed', String(option.dataset.theme === selectedTheme));
+        option.addEventListener('click', () => {
+            const theme = option.dataset.theme;
+            localStorage.setItem('theme', theme);
+            applyTheme(theme);
+            themeOptions.forEach((themeOption) => {
+                themeOption.setAttribute('aria-pressed', String(themeOption === option));
+            });
+            themeCheckbox.checked = false;
+            document.querySelector('.settings-content h2').focus();
+        });
+    });
+
+    themePreference.addEventListener('change', () => {
+        if (localStorage.getItem('theme') === 'auto') {
+            applyTheme('auto');
+        }
+    });
+});

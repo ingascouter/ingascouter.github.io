@@ -1,6 +1,7 @@
 nav {
     --nav-clr: var(--button-default);
-    --nav-hover: var(--button-hover);
+    --button-hovered: var(--button-hover);
+    --nav-hover: var(--button-hovered);
     --nav-font: var(--body-font);
     --nav-open-time: 0.5s;
     --nav-dd-time: 0.3s;
@@ -110,7 +111,6 @@ nav {
         filter: grayscale(1) invert(1) brightness(5);
     }
 
-    #theme-toggle button,
     #webshop a {
         font-size: x-large;
         line-height: 0;
@@ -200,11 +200,107 @@ nav {
             color: white;
         }
 
-        #theme-toggle {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            color: white;
+        #theme-selector {
+            display: block;
+            width: 100%;
+
+            > .dd-btn {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                width: 100%;
+                padding: 8px 36px 8px 12px;
+                background: var(--button-default);
+                color: white;
+                font: inherit;
+                text-align: left;
+                border-radius: 14px;
+            }
+
+            > .dd-btn::after {
+                right: 12px;
+                margin: 0;
+            }
+
+            > input[type="checkbox"]:checked ~ .dd-btn,
+            &:not(.is-closed):focus-within > .dd-btn,
+            &:not(.is-closed):hover > .dd-btn {
+                background: var(--button-hovered);
+                border-radius: 14px 14px 0 0;
+            }
+
+            > input[type="checkbox"]:checked ~ .dropdown-content,
+            &:not(.is-closed):focus-within .dropdown-content {
+                grid-template-rows: 1fr;
+            }
+
+            > input[type="checkbox"]:checked ~ .dd-btn::after,
+            &:not(.is-closed):focus-within > .dd-btn::after {
+                transform: translateY(-30%) rotate(225deg);
+            }
+
+            &.is-closed > .dd-btn {
+                background: var(--button-default);
+                border-radius: 14px;
+            }
+
+            &.is-closed .dropdown-content {
+                grid-template-rows: 0fr;
+            }
+
+            &.is-closed > .dd-btn::after {
+                transform: translateY(-70%) rotate(45deg);
+            }
+
+            .dropdown-content {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--nav-clr);
+                z-index: 1;
+                border-radius: 0 0 14px 14px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+
+                > div {
+                    border-radius: 0 0 14px 14px;
+                }
+            }
+
+            .theme-option {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                width: 100%;
+                padding: 8px 12px;
+                background: transparent;
+                color: white;
+                text-align: left;
+                cursor: pointer;
+            }
+
+            .theme-option:last-child {
+                border-radius: 0 0 14px 14px;
+            }
+
+            .theme-option:hover,
+            .theme-option:focus-visible,
+            .theme-option[aria-pressed="true"] {
+                background: var(--nav-hover);
+            }
+
+            .theme-check {
+                margin-left: auto;
+                visibility: hidden;
+            }
+
+            [aria-pressed="true"] .theme-check {
+                visibility: visible;
+            }
+        }
+
+        &:has(#theme-selector > input:checked, #theme-selector:hover, #theme-selector:focus-within) > div {
+            overflow: visible;
         }
     }
 
