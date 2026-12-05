@@ -1,10 +1,6 @@
 // Hide elements that require JS if JS is not enabled
 html:not(.js-enabled) .js-needed {
-    display: none;
-}
-
-html:not(.js-enabled) #theme-selector .js-theme-option {
-    display: none;
+    display: none !important;
 }
 
 main {
