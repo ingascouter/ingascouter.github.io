@@ -143,6 +143,76 @@ nav {
         }
     }
 
+    .settings-menu {
+        position: relative;
+    }
+
+    .settings-menu > .settings-hamburger {
+        display: grid;
+        place-items: center;
+        box-sizing: border-box;
+        width: 55px;
+        height: 55px;
+        padding: 0;
+        font-size: x-large;
+        line-height: 23px;
+
+        i {
+            transition: transform var(--nav-dd-time) ease;
+        }
+    }
+
+    #settings-menu-toggle {
+        display: none;
+    }
+
+    .settings-panel {
+        display: grid;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: min(280px, 100vw);
+        background: var(--nav-clr);
+        grid-template-rows: 0fr;
+        transition: grid-template-rows var(--nav-dd-time) ease-out;
+        border-radius: 0 0 0 15px;
+        box-shadow:
+            0 8px 8px -8px rgba(0, 0, 0, 0.25),
+            -8px 0 8px -8px rgba(0, 0, 0, 0.25),
+            8px 0 8px -8px rgba(0, 0, 0, 0.25);
+
+        > div {
+            min-height: 0;
+            overflow: hidden;
+        }
+
+        .settings-content {
+            padding: 8px 16px;
+        }
+
+        h2 {
+            margin: 8px 0;
+            color: white;
+        }
+
+        #theme-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+        }
+    }
+
+    .settings-menu:focus-within .settings-panel {
+        grid-template-rows: 1fr;
+    }
+
+    .settings-menu:focus-within {
+        .settings-hamburger i {
+            transform: rotate(45deg);
+        }
+    }
+
     /* Desktop nav */
     @media (hover: hover) and (min-width: 830px) {
         .dropdown:hover .dropdown-content,
@@ -153,6 +223,19 @@ nav {
 
         .desk-hide {
             display: none;
+        }
+
+        .settings-panel {
+            width: 280px;
+        }
+
+        .settings-menu:hover .settings-panel,
+        .settings-menu:focus-within .settings-panel {
+            grid-template-rows: 1fr;
+        }
+
+        .settings-menu:hover .settings-hamburger i {
+            transform: rotate(45deg);
         }
 
         .dropdown-content {
@@ -200,6 +283,14 @@ nav {
     @media (hover: none), (max-width: 830px) {
         .hamburger {
             display: block;
+        }
+
+        #settings-menu-toggle:checked ~ .settings-panel {
+            grid-template-rows: 1fr;
+        }
+
+        .settings-menu:has(#settings-menu-toggle:checked) .settings-hamburger i {
+            transform: rotate(45deg);
         }
 
         .nav-links {

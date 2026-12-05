@@ -10,10 +10,12 @@ let mybutton = document.getElementById("scrolltotop");
 window.onscroll = function () {
   var currentScrollPos = window.scrollY;
   // Navbar hide/show functionality
-  var mobileMenuOpen = document.getElementById("mobile-menu-toggle").checked;
+  var menuOpen = document.getElementById("mobile-menu-toggle").checked
+    || (window.matchMedia("(hover: none), (max-width: 830px)").matches
+      && document.getElementById("settings-menu-toggle").checked);
 
-  // Don't hide navbar if mobile menu is open
-  if (mobileMenuOpen) {
+  // Don't hide navbar if a menu is open
+  if (menuOpen) {
     document.getElementById("autohide").style.top = "0";
   }
   // Otherwise, handle normal scroll behavior

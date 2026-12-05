@@ -87,9 +87,24 @@
                 <li id="kuksa" class="mobile-hide"><a title="Kuksa" href="https://kuksa.partio.fi" target="_blank"
                         rel="noopener noreferrer"><img height="40" width="40" alt="Kuksa Logo"
                             src="https://ingascouter.github.io/assets/icons/kuksa_logo.png"></a></li>
-                <li id="theme-toggle" class="js-needed">
-                    <button aria-label="Växla tema" title="Växla tema" onclick="toggleDarkMode()"><i
-                            class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i></button>
+                <li class="settings-menu">
+                    <input type="checkbox" id="settings-menu-toggle">
+                    <label for="settings-menu-toggle" class="hamburger settings-hamburger"
+                        aria-label="Visa inställningar" aria-controls="settings-panel" title="Inställningar">
+                        <i class="fa-solid fa-gear" aria-hidden="true"></i>
+                    </label>
+                    <div class="settings-panel" id="settings-panel">
+                        <div>
+                            <div class="settings-content">
+                                <h2>Inställningar</h2>
+                                <div id="theme-toggle" class="js-needed">
+                                    <span>Tema</span>
+                                    <button aria-label="Växla tema" title="Växla tema" onclick="toggleDarkMode()"><i
+                                            class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </li>
             </ul>
         </div>
