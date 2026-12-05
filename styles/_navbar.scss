@@ -214,6 +214,8 @@ nav {
                 color: white;
                 font: inherit;
                 text-align: left;
+                cursor: pointer;
+                border: 0;
                 border-radius: 14px;
             }
 
@@ -222,34 +224,18 @@ nav {
                 margin: 0;
             }
 
-            > input[type="checkbox"]:checked ~ .dd-btn,
-            &:not(.is-closed):focus-within > .dd-btn,
-            &:not(.is-closed):hover > .dd-btn {
+            &:focus-within > .dd-btn,
+            &:hover > .dd-btn {
                 background: var(--button-hovered);
                 border-radius: 14px 14px 0 0;
             }
 
-            > input[type="checkbox"]:checked ~ .dropdown-content,
-            &:not(.is-closed):focus-within .dropdown-content {
+            &:focus-within .dropdown-content {
                 grid-template-rows: 1fr;
             }
 
-            > input[type="checkbox"]:checked ~ .dd-btn::after,
-            &:not(.is-closed):focus-within > .dd-btn::after {
+            &:focus-within > .dd-btn::after {
                 transform: translateY(-30%) rotate(225deg);
-            }
-
-            &.is-closed > .dd-btn {
-                background: var(--button-default);
-                border-radius: 14px;
-            }
-
-            &.is-closed .dropdown-content {
-                grid-template-rows: 0fr;
-            }
-
-            &.is-closed > .dd-btn::after {
-                transform: translateY(-70%) rotate(45deg);
             }
 
             .dropdown-content {
@@ -299,7 +285,7 @@ nav {
             }
         }
 
-        &:has(#theme-selector > input:checked, #theme-selector:hover, #theme-selector:focus-within) > div {
+        &:has(#theme-selector:hover, #theme-selector:focus-within) > div {
             overflow: visible;
         }
     }
