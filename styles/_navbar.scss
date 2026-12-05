@@ -5,6 +5,14 @@ nav {
     --nav-open-time: 0.5s;
     --nav-dd-time: 0.3s;
 
+    --mobile-menu-top: -30px;
+    --scarf-seam-inset: -3vw;
+    --scarf-seam-stitch-length: 12px;
+    --scarf-seam-stitch-gap: 10px;
+    --scarf-seam-stitch-width: 2px;
+    --scarf-seam-stitch-color: hsl(from var(--nav-clr) h s calc(l - 7.5));
+    --scarf-tip-clearance: 1rem;
+
     transition: top var(--nav-open-time);
     position: fixed;
     top: 0;
@@ -294,7 +302,6 @@ nav {
         }
 
         .nav-links {
-            --mobile-menu-top: -30px;
             z-index: -1;
             position: fixed;
             left: 0;
@@ -312,8 +319,6 @@ nav {
         }
 
         .nav-items {
-            --scarf-tip-clearance: 4px;
-
             position: relative;
             width: 100%;
             flex: none;
@@ -326,7 +331,7 @@ nav {
                 content: "";
                 position: absolute;
                 z-index: -1;
-                inset: 0 0 50vw;
+                inset: 0 0 calc(50vw + var(--scarf-tip-clearance));
                 background: var(--nav-clr);
             }
 
@@ -344,12 +349,6 @@ nav {
         }
 
         .scarf-seams {
-            --scarf-seam-inset: -3vw;
-            --scarf-seam-stitch-length: 12px;
-            --scarf-seam-stitch-gap: 10px;
-            --scarf-seam-stitch-width: 2px;
-            --scarf-seam-stitch-color: #7c86a2;
-
             position: absolute;
             z-index: 0;
             bottom: var(--scarf-tip-clearance);
@@ -444,7 +443,7 @@ nav {
         }
 
         .mobile-logo {
-            bottom: 10vw;
+            bottom: calc(10vw + var(--scarf-tip-clearance));
 
             > a {
                 display: flex;
