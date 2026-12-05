@@ -156,6 +156,8 @@ main {
             padding: 0.5rem;
             padding-bottom: 0;
             margin-bottom: 1rem;
+            cursor: pointer;
+            transition: box-shadow 0.2s ease;
             summary {
                 font-weight: bold;
                 font-size: 1.2rem;
@@ -175,7 +177,6 @@ main {
             @media (hover: hover) {
                 &:hover {
                     box-shadow: 0 0 5px 5px var(--body-alt);
-                    cursor: pointer;
                 }
             }
         }
