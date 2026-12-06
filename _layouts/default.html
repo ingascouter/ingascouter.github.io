@@ -32,6 +32,11 @@
 
             {% include anchor_headings.html html=content anchorBody="#" generateId="true"
             anchorClass="anchor" headerAttrs="class='anchor-heading'" %}
+            <!-- LikeBtn.com BEGIN -->
+            <span class="likebtn-label">Gilla sidan</span>
+            <span class="likebtn-wrapper noprint" data-identifier="{{ page.url | escape }}" data-theme="bootstrap" data-lang="sv" data-show_like_label="false" data-counter_clickable="true" data-popup_position="bottom" data-popup_style="dark" data-popup_width="100"></span>
+            <script>(function(d,e,s){if(d.getElementById("likebtn_wjs"))return;a=d.createElement(e);m=d.getElementsByTagName(e)[0];a.async=1;a.id="likebtn_wjs";a.src=s;m.parentNode.insertBefore(a, m)})(document,"script","//w.likebtn.com/js/w/widget.js");</script>
+            <!-- LikeBtn.com END -->
             <span class="updated">Uppdaterad <time datetime="{{ page.date | date: '%m-%d-%Y' }}">
                     {{ page.date | swedish_date }}
                 </time></span>
