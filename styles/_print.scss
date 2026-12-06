@@ -1,10 +1,17 @@
 /* ------------ Print Styles ------------ */
 @media print {
+
     header,
     footer,
     .banner,
-    #scrolltotop, .noprint {
+    #scrolltotop,
+    .noprint {
         display: none !important;
+    }
+
+    ::details-content {
+        content-visibility: visible;
+        height: auto !important;
     }
 
     a {
