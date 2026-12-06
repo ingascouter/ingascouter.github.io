@@ -1,0 +1,33 @@
+sv:
+  show_settings: Visa inställningar
+  settings: Inställningar
+  theme: Tema
+  choose_theme: Välj tema
+  auto: Auto
+  light: Ljust
+  dark: Mörkt
+  language: Språk
+  choose_language: Välj språk
+  winter_mode: Vinterläge
+fi:
+  show_settings: Avaa asetukset
+  settings: Asetukset
+  theme: Teema
+  choose_theme: Valitse teema
+  auto: Automaattinen
+  light: Vaalea
+  dark: Tumma
+  language: Kieli
+  choose_language: Valitse kieli
+  winter_mode: Talvitila
+en:
+  show_settings: Show settings
+  settings: Settings
+  theme: Theme
+  choose_theme: Choose theme
+  auto: Auto
+  light: Light
+  dark: Dark
+  language: Language
+  choose_language: Choose language
+  winter_mode: Winter mode

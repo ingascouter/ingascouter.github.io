@@ -1,6 +1,12 @@
 url: https://ingascouter.github.io
 timezone: Europe/Helsinki
 lang: sv
+languages: ["sv", "fi", "en"]
+default_lang: "sv"
+exclude_from_localization: ["assets", "js", "styles", "sitemap.xml", "robots.txt"]
+parallel_localization: true
+sass:
+  sourcemap: never
 title: Ingå Scouter
 description: Ingå Scouter, ibland förkortat ISc, är den enda svenskspråkiga scoutkåren i Ingå som erbjuder aktiviteter för alla åldrar, inklusive veckomöten, hajker och läger. Vår vision är att främja hållbarhet, ledarskap och gemenskap för en bättre framtid för unga.
 logo: "/assets/icons/logo.ico"
@@ -20,6 +26,7 @@ defaults:
       type: "pages"
     values:
       layout: "default"
+      lang: "sv"
       banner: "/assets/banners/banner.png"
       date: 01-01-1970
       toc: true
@@ -28,6 +35,7 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
   - jekyll-toc
+  - jekyll-polyglot
 
 feed:
   posts_limit: 20

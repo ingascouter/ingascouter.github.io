@@ -1,47 +1,135 @@
-- title: Bli scout
+- title:
+    sv: Bli scout
+    fi: Tule mukaan partioon
+    en: Join the Scouts
+  languages: ["sv"]
   dropdown:
-    - title: Vad är scouting?
+    - title:
+        sv: Vad är scouting?
+        fi: Mitä partio on?
+        en: What is Scouting?
+      languages: ["sv"]
       url: /bli/vad
-    - title: Kom med som barn
+    - title:
+        sv: Kom med som barn
+        fi: Tule mukaan lapsena
+        en: Join as a child
+      languages: ["sv"]
       url: /bli/barn
-    - title: Kom med som vuxen
+    - title:
+        sv: Kom med som vuxen
+        fi: Tule mukaan aikuisena
+        en: Join as an adult
+      languages: ["sv"]
       url: /bli/vuxen
 
-- title: Åldersgrupper
+- title:
+    sv: Åldersgrupper
+    fi: Ikäkaudet
+    en: Age Groups
+  languages: ["sv"]
   dropdown:
-    - title: Familjescouter
+    - title:
+        sv: Familjescouter
+        fi: Perhepartiolaiset
+        en: Family Scouts
+      languages: ["sv"]
       url: /grupper/familjescouter
-    - title: Vargungar
+    - title:
+        sv: Vargungar
+        fi: Sudenpennut
+        en: Cub Scouts
+      languages: ["sv"]
       url: /grupper/vargungar
-    - title: Äventyrsscouter
+    - title:
+        sv: Äventyrsscouter
+        fi: Seikkailijat
+        en: Adventurer Scouts
+      languages: ["sv"]
       url: /grupper/aventyrsscouter
-    - title: Spejarscouter
+    - title:
+        sv: Spejarscouter
+        fi: Tarpojat
+        en: Tracker Scouts
+      languages: ["sv"]
       url: /grupper/spejarscouter
-    - title: Explorerscouter
+    - title:
+        sv: Explorerscouter
+        fi: Explorerit
+        en: Explorer Scouts
+      languages: ["sv"]
       url: /grupper/explorerscouter
-    - title: Roverscouter
+    - title:
+        sv: Roverscouter
+        fi: Vaeltajat
+        en: Rover Scouts
+      languages: ["sv"]
       url: /grupper/roverscouter
 
-- title: Om kåren
+- title:
+    sv: Om kåren
+    fi: Lippukunnasta
+    en: About Us
+  languages: ["sv"]
   dropdown:
-    - title: Historia
+    - title:
+        sv: Historia
+        fi: Historia
+        en: History
+      languages: ["sv"]
       url: /om/historia
-    - title: Styrelsen
+    - title:
+        sv: Styrelsen
+        fi: Hallitus
+        en: Board
+      languages: ["sv"]
       url: /om/styrelsen
-    - title: Understöd
+    - title:
+        sv: Understöd
+        fi: Tue toimintaamme
+        en: Support Us
+      languages: ["sv"]
       url: /om/understod
-    - title: Våra lokaler
+    - title:
+        sv: Våra lokaler
+        fi: Tilamme
+        en: Our Facilities
+      languages: ["sv"]
       url: /om/lokaler
-    - title: Hållbarhet
+    - title:
+        sv: Hållbarhet
+        fi: Kestävä kehitys
+        en: Sustainability
+      languages: ["sv"]
       url: /om/hallbarhet
 
-- title: För medlemmar
+- title:
+    sv: För medlemmar
+    fi: Jäsenille
+    en: For Members
+  languages: ["sv"]
   dropdown:
-    - title: Användning av kuksa
+    - title:
+        sv: Användning av kuksa
+        fi: Kuksa-ohjeet
+        en: Using Kuksa
+      languages: ["sv"]
       url: /medlemmar/kuksa
-    - title: Märken
+    - title:
+        sv: Märken
+        fi: Merkit
+        en: Badges
+      languages: ["sv"]
       url: /medlemmar/marken
-    - title: Kårens ordlista
+    - title:
+        sv: Kårens ordlista
+        fi: Lippukunnan sanasto
+        en: Scout Group Glossary
+      languages: ["sv"]
       url: /medlemmar/ordlista
-    - title: Scoutförmåner
+    - title:
+        sv: Scoutförmåner
+        fi: Jäsenedut
+        en: Member Benefits
+      languages: ["sv"]
       url: /medlemmar/formaner

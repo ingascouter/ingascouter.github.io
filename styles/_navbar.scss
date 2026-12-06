@@ -81,8 +81,8 @@ nav {
         text-wrap: balance;
     }
 
-    a[aria-current="page"]:not(.logo),
-    .dropdown:has(a[aria-current="page"]) > .dd-btn {
+    a[aria-current="page"]:not(.logo):not(.language-option),
+    .dropdown:not(#theme-selector):not(#language-selector):has(a[aria-current="page"]) > .dd-btn {
         background: var(--nav-hover);
         text-decoration: underline;
         text-decoration-thickness: 2px;
@@ -136,8 +136,8 @@ nav {
         grid-template-rows: 0fr;
         transition: grid-template-rows var(--nav-dd-time) ease-out;
 
-        a:hover,
-        a:focus {
+        a:not(.language-option):hover,
+        a:not(.language-option):focus {
             text-decoration-style: wavy;
             text-decoration-line: underline;
         }
@@ -266,7 +266,8 @@ nav {
             color: white;
         }
 
-        #theme-selector {
+        #theme-selector,
+        #language-selector {
             display: block;
             width: 100%;
 
@@ -321,7 +322,8 @@ nav {
                 }
             }
 
-            .theme-option {
+            .theme-option,
+            .language-option {
                 display: flex;
                 align-items: center;
                 gap: 10px;
@@ -331,29 +333,49 @@ nav {
                 color: white;
                 text-align: left;
                 cursor: pointer;
+                text-decoration: none;
+                text-decoration-line: none;
             }
 
-            .theme-option:last-child {
+            .theme-option:last-child,
+            .language-option:last-child {
                 border-radius: 0 0 14px 14px;
             }
 
             .theme-option:hover,
             .theme-option:focus-visible,
-            .theme-option[aria-pressed="true"] {
+            .theme-option[aria-pressed="true"],
+            .language-option:hover,
+            .language-option:focus-visible,
+            .language-option[aria-pressed="true"],
+            .language-option[aria-current="page"] {
                 background: var(--nav-hover);
             }
 
-            .theme-check {
+            .theme-check,
+            .language-check {
                 margin-left: auto;
                 visibility: hidden;
             }
 
-            [aria-pressed="true"] .theme-check {
+            .language-flag {
+                flex: 0 0 1.25em;
+                text-align: center;
+            }
+
+            [aria-pressed="true"] .theme-check,
+            [aria-pressed="true"] .language-check,
+            [aria-current="page"] .language-check {
                 visibility: visible;
             }
         }
 
-        &:has(#theme-selector:hover, #theme-selector:focus-within) > div {
+        #language-selector {
+            margin-top: 8px;
+        }
+
+        &:has(#theme-selector:hover, #theme-selector:focus-within,
+            #language-selector:hover, #language-selector:focus-within) > div {
             overflow: visible;
         }
     }
@@ -370,7 +392,7 @@ nav {
 
     /* Desktop nav */
     @media (hover: hover) and (min-width: 830px) {
-        .dropdown:not(#theme-selector):hover .dropdown-content,
+        .dropdown:not(#theme-selector):not(#language-selector):hover .dropdown-content,
         .dropdown .dropdown-content:focus-within {
             display: grid;
             grid-template-rows: 1fr;
@@ -397,7 +419,7 @@ nav {
             border-radius: 0 0 15px 15px;
         }
 
-        .dropdown:not(#theme-selector):hover .dd-btn::after,
+        .dropdown:not(#theme-selector):not(#language-selector):hover .dd-btn::after,
         .dropdown:focus-within .dd-btn::after {
             transform: translateY(-30%) rotate(225deg);
         }

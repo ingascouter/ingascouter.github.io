@@ -1,4 +1,5 @@
 <header>
+    {% assign settings = site.data.settings[site.active_lang] %}
     {% assign nav_page_url = page.url | remove: ".html" %}
     <nav id="autohide">
         <div class="navbar">
@@ -23,26 +24,34 @@
                 <div class="nav-links">
                     <ul class="nav-items">
                         {% for item in site.data.nav %}
+                        {% assign item_languages = item.languages | default: site.languages %}
+                        {% if item_languages contains site.active_lang %}
+                        {% assign item_title = item.title[site.active_lang] | default: item.title %}
                         {% if item.dropdown %}
                         <li class="dropdown">
                             <input type="checkbox" id="dropdown{{ forloop.index }}" name="dropdown">
-                            <label title="{{ item.title }}" for="dropdown{{ forloop.index }}" class="dd-btn">
-                                {{ item.title }}
+                            <label title="{{ item_title }}" for="dropdown{{ forloop.index }}" class="dd-btn">
+                                {{ item_title }}
                             </label>
                             <ul class="dropdown-content">
                                 <div>
                                     {% for link in item.dropdown %}
-                                    <li><a href="{{ link.url }}" title="{{ link.title }}" {% if nav_page_url == link.url
-                                            %}aria-current="page"{% endif %}>{{ link.title }}</a></li>
+                                    {% assign link_languages = link.languages | default: site.languages %}
+                                    {% if link_languages contains site.active_lang %}
+                                    {% assign link_title = link.title[site.active_lang] | default: link.title %}
+                                    <li><a href="{{ link.url }}" title="{{ link_title }}" {% if nav_page_url == link.url
+                                            %}aria-current="page"{% endif %}>{{ link_title }}</a></li>
+                                    {% endif %}
                                     {% endfor %}
                                 </div>
                             </ul>
                         </li>
                         {% else %}
                         <li>
-                            <a href="{{ item.url }}" title="{{ item.title }}" {% if nav_page_url == item.url
-                                    %}aria-current="page"{% endif %}>{{ item.title }}</a>
+                            <a href="{{ item.url }}" title="{{ item_title }}" {% if nav_page_url == item.url
+                                    %}aria-current="page"{% endif %}>{{ item_title }}</a>
                         </li>
+                        {% endif %}
                         {% endif %}
                         {% endfor %}
 
@@ -90,44 +99,79 @@
                 <li class="settings-menu">
                     <input type="checkbox" id="settings-menu-toggle">
                     <label for="settings-menu-toggle" class="hamburger settings-hamburger"
-                        aria-label="Visa inställningar" aria-controls="settings-panel" title="Inställningar">
+                        aria-label="{{ settings.show_settings }}" aria-controls="settings-panel"
+                        title="{{ settings.settings }}">
                         <i class="fa-solid fa-gear" aria-hidden="true"></i>
                     </label>
                     <div class="settings-panel" id="settings-panel">
                         <div>
                             <div class="settings-content">
-                                <h2>Inställningar</h2>
+                                <h2>{{ settings.settings }}</h2>
                                 <div id="theme-selector" class="dropdown js-needed">
                                     <button class="dd-btn" type="button" aria-controls="theme-options" tabindex="-1">
                                         <i class="fa-solid fa-palette" aria-hidden="true"></i>
-                                        <span>Tema</span>
+                                        <span>{{ settings.theme }}</span>
                                     </button>
                                     <div class="dropdown-content" id="theme-options">
-                                        <div role="group" aria-label="Välj tema">
+                                        <div role="group" aria-label="{{ settings.choose_theme }}">
                                             <button class="theme-option" type="button" data-theme="auto"
                                                 aria-pressed="true">
                                                 <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
-                                                <span>Auto</span>
+                                                <span>{{ settings.auto }}</span>
                                                 <i class="fa-solid fa-check theme-check" aria-hidden="true"></i>
                                             </button>
                                             <button class="theme-option" type="button"
                                                 data-theme="light" aria-pressed="false">
                                                 <i class="fa-solid fa-sun" aria-hidden="true"></i>
-                                                <span>Ljust</span>
+                                                <span>{{ settings.light }}</span>
                                                 <i class="fa-solid fa-check theme-check" aria-hidden="true"></i>
                                             </button>
                                             <button class="theme-option" type="button"
                                                 data-theme="dark" aria-pressed="false">
                                                 <i class="fa-solid fa-moon" aria-hidden="true"></i>
-                                                <span>Mörkt</span>
+                                                <span>{{ settings.dark }}</span>
                                                 <i class="fa-solid fa-check theme-check" aria-hidden="true"></i>
                                             </button>
                                         </div>
                                     </div>
                                 </div>
+                                <div id="language-selector" class="dropdown js-needed">
+                                    <button class="dd-btn" type="button" aria-controls="language-options" tabindex="-1">
+                                        <i class="fa-solid fa-language" aria-hidden="true"></i>
+                                        <span>{{ settings.language }}</span>
+                                    </button>
+                                    <div class="dropdown-content" id="language-options">
+                                        <div role="group" aria-label="{{ settings.choose_language }}">
+                                            {% assign relative_page_url = page.url %}
+                                            {% if site.active_lang != site.default_lang %}
+                                            {% assign active_language_prefix = "/" | append: site.active_lang | append: "/" %}
+                                            {% assign relative_page_url = relative_page_url | remove_first: active_language_prefix %}
+                                            {% endif %}
+                                            {% for language in site.languages %}
+                                            {% assign language_name = "Svenska" %}
+                                            {% assign language_flag = "🇸🇪" %}
+                                            {% if language == "fi" %}
+                                            {% assign language_name = "Suomi" %}
+                                            {% assign language_flag = "🇫🇮" %}
+                                            {% elsif language == "en" %}
+                                            {% assign language_name = "English" %}
+                                            {% assign language_flag = "🇬🇧" %}
+                                            {% endif %}
+                                            {% capture language_href %}{{ site.baseurl }}/{% if language != site.default_lang %}{{ language }}/{% endif %}{% if relative_page_url != '/' %}{{ relative_page_url | remove_first: '/' }}{% endif %}{% endcapture %}
+                                            <a class="language-option" {% static_href %}href="{{ language_href }}"{% endstatic_href %}
+                                                {% if language == site.active_lang %}aria-current="page"{% endif %}>
+                                                <span class="language-flag" aria-hidden="true">{{ language_flag }}</span>
+                                                <span>{{ language_name }}</span>
+                                                <i class="fa-solid fa-check language-check" aria-hidden="true"></i>
+                                            </a>
+                                            {% endfor %}
+                                        </div>
+                                    </div>
+                                </div>
                                 <div class="winter-setting js-needed">
                                     <label for="winter-mode-toggle">
-                                        <span><i class="fa-solid fa-snowflake" aria-hidden="true"></i> Vinterläge</span>
+                                        <span><i class="fa-solid fa-snowflake" aria-hidden="true"></i>
+                                            {{ settings.winter_mode }}</span>
                                         <input type="checkbox" id="winter-mode-toggle">
                                     </label>
                                 </div>
