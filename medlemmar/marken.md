@@ -61,8 +61,6 @@ I allmänhet finns uppdrags- och kursmärken på höger ficka under landsmärket
 
 ### Visselpipor
 
-[![Visselpipan](/assets/pictures/visselpipa.jpg)](/assets/pictures/visselpipa.jpg)
-
 Visselpipan hålls i riggens vänstra ficka när den bärs. Visselpipssnodden är grön för exlorerscouter, brun för roverscouter utan scoutledarfullmakt, blå för äldre ledare utan scoutledarfullmakt och vit för scoutledare med scoutledarfullmakt.
 
 ### Bälte
