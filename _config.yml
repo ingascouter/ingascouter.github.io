@@ -4,7 +4,7 @@ lang: sv
 languages: ["sv", "fi", "en"]
 default_lang: "sv"
 exclude_from_localization: ["assets", "js", "styles", "sitemap.xml", "robots.txt"]
-parallel_localization: true
+parallel_localization: false
 sass:
   sourcemap: never
 title: Ingå Scouter
