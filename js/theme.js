@@ -1,6 +1,6 @@
 const savedTheme = localStorage.getItem('theme');
 const themePreference = window.matchMedia("(prefers-color-scheme: dark)");
-const selectedTheme = ['auto', 'dark', 'light'].includes(savedTheme) ? savedTheme : 'light';
+const selectedTheme = ['auto', 'dark', 'light'].includes(savedTheme) ? savedTheme : 'auto';
 
 function applyTheme(theme) {
     document.documentElement.style.colorScheme = theme === 'auto'
