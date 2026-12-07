@@ -46,6 +46,14 @@ main {
             text-decoration: none;
         }
 
+        a[target="_blank"]::after {
+            display: inline-block;
+            content: "\f35d";
+            font: var(--fa-font-solid);
+            font-size: 0.8rem;
+            margin: 0 3px 0 5px;
+        }
+
         // Images
         img {
             margin: auto;

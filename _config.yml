@@ -36,6 +36,7 @@ plugins:
   - jekyll-seo-tag
   - jekyll-toc
   - jekyll-polyglot
+  - jekyll-target-blank
 
 feed:
   posts_limit: 20
