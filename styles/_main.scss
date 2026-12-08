@@ -54,6 +54,14 @@ main {
             margin: 0 3px 0 5px;
         }
 
+        hr {
+            border: none;
+            height: 15px;
+            background-image: url(/assets/icons/whitelogo.ico);
+            background-repeat: space no-repeat;
+            background-size: 15px;
+        }
+
         // Images
         img {
             margin: auto;
