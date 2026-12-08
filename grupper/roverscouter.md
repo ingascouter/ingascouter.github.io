@@ -15,7 +15,7 @@ unga. Vad väntar du på, kom med!"
     </div>
     <div>
         <h1 id="grupp">Rover&shy;scouter</h1>
-        <h2 id="alder">18-22-åringar</h2>
+        <h2 id="alder">18-25-åringar</h2>
     </div>
 </div>
 
