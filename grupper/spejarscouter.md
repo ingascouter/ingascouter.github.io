@@ -14,8 +14,8 @@ unga. Vad väntar du på, kom med!"
             src="/assets/icons/spejarscouter.png" alt="Spejarscouter" class="aldersgrupp-logo">
     </div>
     <div>
-        <h1 id="grupp">Spejar&shy;scouter</h1>
-        <h2 id="alder">12-14-åringar (åk 6-8)</h2>
+        <h1 id="group-name">Spejar&shy;scouter</h1>
+        <h2 id="age">12-14-åringar (åk 6-8)</h2>
     </div>
 </div>
 

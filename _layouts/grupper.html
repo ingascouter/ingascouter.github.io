@@ -9,7 +9,7 @@
     {% include header.html %}
     <main>
         <img class="banner" draggable="false" src="{{ page.banner }}" alt="Banner">
-        <article class="group">
+        <article id="group">
             {{ content }}
             <span class="updated">Uppdaterad <time datetime="{{ page.date | date: '%m-%d-%Y' }}">
                     {{ page.date | swedish_date }}

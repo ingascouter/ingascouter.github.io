@@ -15,8 +15,8 @@ unga. Vad väntar du på, kom med!"
             src="/assets/icons/vargungar.png" alt="Vargungar" class="aldersgrupp-logo">
     </div>
     <div>
-        <h1 id="grupp">Varg&shy;ungar</h1>
-        <h2 id="alder">7-9-åringar (åk 1-3)</h2>
+        <h1 id="group-name">Varg&shy;ungar</h1>
+        <h2 id="age">7-9-åringar (åk 1-3)</h2>
     </div>
 </div>
 

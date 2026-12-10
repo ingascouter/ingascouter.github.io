@@ -14,8 +14,8 @@ unga. Vad väntar du på, kom med!"
             src="/assets/icons/explorerscouter.png" alt="Explorerscouter" class="aldersgrupp-logo">
     </div>
     <div>
-        <h1 id="grupp">Explorer&shy;scouter</h1>
-        <h2 id="alder">15-17-åringar (åk 9 till åk 2 i andra stadiet)</h2>
+        <h1 id="group-name">Explorer&shy;scouter</h1>
+        <h2 id="age">15-17-åringar (åk 9 till åk 2 i andra stadiet)</h2>
     </div>
 </div>
 

@@ -14,8 +14,8 @@ unga. Vad väntar du på, kom med!"
             src="/assets/icons/roverscouter.png" alt="Roverscouter" class="aldersgrupp-logo">
     </div>
     <div>
-        <h1 id="grupp">Rover&shy;scouter</h1>
-        <h2 id="alder">18-25-åringar</h2>
+        <h1 id="group-name">Rover&shy;scouter</h1>
+        <h2 id="age">18-25-åringar</h2>
     </div>
 </div>
 
