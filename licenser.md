@@ -20,6 +20,8 @@ Jekyll och de här Jekyll-tilläggen distribueras under MIT-licensen:
 - [jekyll-sitemap](https://github.com/jekyll/jekyll-sitemap)
 - [jekyll-seo-tag](https://github.com/jekyll/jekyll-seo-tag)
 - [jekyll-toc](https://github.com/toshimaru/jekyll-toc)
+- [jekyll-polyglot](https://github.com/untra/polyglot)
+- [jekyll-target-blank](https://github.com/keithmifsud/jekyll-target-blank)
 
 ## Font Awesome Free
 
