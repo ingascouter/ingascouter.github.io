@@ -99,6 +99,18 @@ document.addEventListener("DOMContentLoaded", function() {
     newdiv.setAttribute('id',"lightbox");
     document.body.appendChild(newdiv);
 
+    //link unlinked article images to their original files
+    document.querySelectorAll('#default img').forEach(image => {
+        if (image.closest('a')) {
+            return;
+        }
+
+        var link = document.createElement('a');
+        link.setAttribute('href', image.currentSrc || image.src);
+        image.parentNode.insertBefore(link, image);
+        link.appendChild(image);
+    });
+
     //add classes to links to be able to initiate lightboxes
     var elements = document.querySelectorAll('a');
     elements.forEach(element => {
@@ -117,7 +129,8 @@ document.addEventListener("DOMContentLoaded", function() {
                 var filename = href.split('/').pop();
                 var split = filename.split(".");
                 var name = split[0];
-                element.setAttribute('title',name);
+                var image = element.querySelector('img');
+                element.setAttribute('title', image && image.getAttribute('alt') || element.getAttribute('title') || name);
             }
         }
     });
