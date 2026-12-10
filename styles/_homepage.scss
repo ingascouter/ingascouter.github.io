@@ -1,4 +1,10 @@
 #home {
+    .description {
+        padding: 3rem 2rem;
+        background: var(--body-bg);
+        margin: 5rem 0;
+    }
+
     h2 {
         text-align: center;
         font-size: 2rem;
@@ -13,5 +19,39 @@
 
     #join p {
         max-width: 55ch;
+    }
+
+    .fullpage {
+        position: relative;
+        isolation: isolate;
+
+        &::before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            inset-block: 0;
+            left: 50%;
+            width: 100vw;
+            transform: translateX(-50%) scale(1.01);
+            filter: brightness(0.5) blur(2px);
+            background-size: cover;
+            background-position: center;
+        }
+    }
+
+    #welcome::before {
+        background-image: url("/assets/banners/spelifix-banner.jpg");
+    }
+
+    #about::before {
+        background-image: url("/assets/pictures/vedgrundet2.jpg");
+    }
+
+    #join::before {
+        background-image: url("/assets/pictures/vedgrundet1.jpg");
+    }
+
+    #qna::before {
+        background-image: url("/assets/pictures/kajo.png");
     }
 }

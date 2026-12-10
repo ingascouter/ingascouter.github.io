@@ -13,6 +13,7 @@ html:not(.js-enabled) .js-needed {
 }
 
 main {
+    overflow-x: clip;
     min-height: calc(100svh - 55px);
 
     // Banner picture styling
