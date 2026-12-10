@@ -419,6 +419,10 @@ nav {
             border-radius: 0 0 15px 15px;
         }
 
+        .nav-items .dropdown-content > div {
+            border-radius: inherit;
+        }
+
         .dropdown:not(#theme-selector):not(#language-selector):hover .dd-btn::after,
         .dropdown:focus-within .dd-btn::after {
             transform: translateY(-30%) rotate(225deg);
