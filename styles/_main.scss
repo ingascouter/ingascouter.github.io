@@ -113,6 +113,35 @@ main {
             margin-bottom: 1rem;
         }
 
+        abbr[title] {
+            position: relative;
+
+            /* ensure consistent styling across browsers */
+            text-decoration: underline dotted;
+        }
+
+        /* Show tooltip on touch devices */
+        @media (hover:none) {
+            abbr[title]:hover::after {
+                content: attr(title);
+
+                /* position tooltip like the native one */
+                position: absolute;
+                left: 0;
+                top: 30px;
+                z-index: 1;
+
+                /* style tooltip */
+                background-color: var(--body-alt);
+                color: var(--body-txt);
+                border-radius: 1rem;
+                font-size: 14px;
+                font-weight: bold;
+                padding: 3px 10px;
+            }
+        }
+
+
         // Button styling
         .button {
             display: inline-flex;
