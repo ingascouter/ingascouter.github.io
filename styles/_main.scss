@@ -55,6 +55,11 @@ main {
             margin: 0 3px 0 5px;
         }
 
+        ::target-text {
+            background-color: rebeccapurple;
+            color: white;
+        }
+
         hr {
             border: none;
             height: 15px;
